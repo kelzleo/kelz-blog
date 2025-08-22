@@ -1,0 +1,16 @@
+{
+  "blogs": [
+    {
+      "title": "my first blog",
+      "body": "Why do we use it bla bla bla",
+      "author": "kelz",
+      "id": 1
+    },
+    {
+      "title": "opening party",
+      "body": "why do we need it, bla na ba, bla nabla",
+      "author": "billie",
+      "id": 2
+    }
+  ]
+}
